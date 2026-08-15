@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en" class="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Isuru Madusara — Software Engineer</title>
+  <meta name="description" content="Portfolio of Isuru Madusara, Software Engineer. Zen-minimal Japanese-inspired design showcasing projects, skills, and certifications." />
+  <meta name="theme-color" content="#f5f2ea" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Grain / paper texture overlay -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#certs">Certificates</a>
+      <a href="#contact" class="nav__cta"></span> Connect</a>
+    </nav>
+    <button class="nav__toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero reveal" id="hero">
+
+      <div class="hero__inner">
+        <div class="hero__text">
+      
+          <h1 class="hero__title">
+            Isuru<br />Madusara
+          </h1>
+          <p class="hero__role">BSc(hons) in Computing(Information System)</p>
+          <p class="hero__lead">
+          I am currently pursuing my Bachelor's degree in Computing (Information Systems) 
+          and have a strong interest in cybersecurity, network engineering and full-stack
+          software development
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--solid">View Work <span aria-hidden="true">↓</span></a>
+<a href="assests/Isuru_Madusara_CV.pdf"
+   class="btn btn--ghost"
+   download>
+   Download CV
+</a>
+          </div>
+        </div>
+        <div class="hero__portrait">
+          <div class="portrait__frame">
+            <img src="public/images/profile2.png" alt="Portrait of Isuru Madusara" />
+        
+          </div>
+          <div class="enso" aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="scroll-hint" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="scroll-hint__line"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="section__head reveal">
+       
+        <h2 class="section__title">About Me</h2>
+        <div class="section__rule"></div>
+      </div>
+      <div class="about reveal">
+        <div class="about__lead">
+          <p>
+I am an Information Systems undergraduateat the University of Greenwich, focused on building a strong foundation in system design, networking, and scalable architectures  
+
+          </p>
+        </div>
+        <div class="about__body">
+          <p>
+With a foundation built on network administration and cybersecurity, I enjoy turning complex system challenges into secure, structured solutions. Whether configuring Cisco network topologies or solving hands-on Capture The Flag (CTF) challenges, I care deeply about performance, defense, and system integrity.
+          </p>
+          <p>
+When I’m not analyzing networks or writing scripts, I’m actively learning something new from expanding my Japanese fluency (JLPT N4) to mastering new security tools. I bring a mindset of kaizen continuous improvement to every project and system I build.
+          </p>
+          <ul class="about__facts">
+            <li><span class="fact__k">Based in</span><span class="fact__v">Sri Lanka</span></li>
+            <li><span class="fact__k">Focus</span><span class="fact__v">Web · Full-Stack · Networking</span></li>
+            <li><span class="fact__k">Status</span><span class="fact__v">Open to work</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="section__head reveal">
+        <h2 class="section__title">Projects</h2>
+        <div class="section__rule"></div>
+      </div>
+      <div class="projects">
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="public/images/project1.png" alt="Abstract zen illustration for project one" />
+          </div>
+          <div class="project__content">
+            
+            <h3 class="project__title">Forest Guard</h3>
+            <p class="project__desc">
+             Web platform designed to digitize and manage the timber industry and forestry conservation in Sri Lanka. 
+            </p>
+            <ul class="project__tags">
+              <li>React</li><li>PHP</li><li>Laravel</li><li>MySQL</li><li>Postgrey</li>
+            </ul>
+            <a class="clink" href="https://github.com/Isuru-Madusara/forest-guard-frontend" target="_blank" rel="noopener noreferrer" data-github>View project</span></a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="public/images/project2.png" alt="Abstract zen illustration for project two" />
+          </div>
+          <div class="project__content">
+            
+            <h3 class="project__title">Gido</h3>
+            <p class="project__desc">
+             Japan ICT Career Training Platform
+            </p>
+            <ul class="project__tags">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li>
+            </ul>
+            <a class="clink" href="https://github.com/Isuru-Madusara/Gid-" target="_blank" rel="noopener noreferrer" data-github>View project</span></a>
+          </div>
+        </article>
+
+        <article class="project reveal">
+          <div class="project__media">
+            <img src="public/images/project3.png" alt="Abstract zen illustration for project three" />
+          </div>
+          <div class="project__content">
+            <h3 class="project__title">Paddy.lk</h3>
+            <p class="project__desc">
+   Modern Rice Trading
+Connecting Farmers & Buyers
+Experience the future of rice trading with our advanced platform. Real-time pricing, secure transactions, and nationwide reach.
+            </p>
+            <ul class="project__tags">
+              <li>JavaScript</li><li>HTML</li><li>CSS</li>
+            </ul>
+            <a class="clink" href="https://github.com/Isuru-Madusara/AGRO" target="_blank" rel="noopener noreferrer" data-github>View project</span></a>
+          </div>
+        </article>
+        <p> <a class="clink" href="https://github.com/Isuru-Madusara/" target="_blank" rel="noopener noreferrer" data-github>More..</span></a></p>
+      </div>
+    </section>
+
+
+    <!-- CERTIFICATES -->
+    <section class="section" id="certs">
+      <div class="section__head reveal">
+        
+        <h2 class="section__title">Certificates</h2>
+        <div class="section__rule"></div>
+      </div>
+      <div class="certs">
+                <article class="cert reveal">
+          <div class="cert__body">
+            <h3 class="cert__title">Networking Devices and Initial Configuration</h3>
+            <p class="cert__org">Cisco Networking Academy</p>
+          </div>
+          <span class="cert__year">Issued Apr 2026</span>
+        </article>
+        <article class="cert reveal">
+          <div class="cert__body">
+            <h3 class="cert__title">Python Essentials 1</h3>
+            <p class="cert__org">Cisco Networking Academy</p>
+          </div>
+          <span class="cert__year">Issued Feb 2025</span>
+        </article>
+                <article class="cert reveal">
+          <div class="cert__body">
+            <h3 class="cert__title">JLPT N4</h3>
+            <p class="cert__org">The Japan Foundation</p>
+          </div>
+          <span class="cert__year">Issued Aug 2025</span>
+        </article>
+        <article class="cert reveal">
+          <div class="cert__body">
+            <h3 class="cert__title">Front-End Web Development</h3>
+            <p class="cert__org">University of Moratuwa</p>
+          </div>
+          <span class="cert__year">Issued Feb 2024</span>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="contact__inner reveal">
+         
+        <h2 class="contact__title">Let's Connect</h2>
+        <p class="contact__lead">
+          Have a project in mind, or just want to say hello? I'd love to hear
+          from you.
+        </p>
+        <div class="contact__links">
+          <a class="clink" href="https://www.linkedin.com/in/isuru-madusara-a49a2a2b1" target="_blank" rel="noopener noreferrer">
+             
+            <span class="clink__name">LinkedIn</span>
+            <span class="clink__arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="clink" href="https://github.com/Isuru-Madusara" target="_blank" rel="noopener noreferrer" data-github>
+             
+            <span class="clink__name">GitHub</span>
+            <span class="clink__arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="clink" href="mailto:isurumadusara99@gmail.com">
+             
+            <span class="clink__name">Email</span>
+            <span class="clink__arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Isuru Madusara</p>
+    <p class="footer__jp">Thank you for visiting</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
