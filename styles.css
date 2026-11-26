@@ -47,19 +47,19 @@ body {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.045'/%3E%3C/svg%3E");
 }
 
-img { max-width: 100%; display: block; }
+img { max-width: 100%; height: auto; display: block; }
 a { color: inherit; text-decoration: none; }
 em { font-style: normal; color: var(--hanko); }
 
 .jp { font-family: var(--font-serif); }
 
 /* ---------- Reveal animation ---------- */
-.reveal {
+.js .reveal {
   opacity: 0;
   transform: translateY(28px);
   transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
 }
-.reveal.is-visible { opacity: 1; transform: none; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
 
 /* ============================================
    Navigation
@@ -351,6 +351,115 @@ em { font-style: normal; color: var(--hanko); }
 }
 .project__link:hover { gap: 0.75rem; color: var(--hanko); }
 
+.project__desc code {
+  font-size: 0.88em; padding: 0.05rem 0.35rem;
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+}
+
+/* ---------- Cloud & DevOps projects ---------- */
+.section__intro { color: var(--ink-soft); max-width: 62ch; margin: -1.75rem 0 2.25rem; }
+.ops { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; }
+.op {
+  display: flex; flex-direction: column;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--hanko);
+  border-radius: var(--radius);
+  transition: transform 0.5s var(--ease), box-shadow 0.5s var(--ease);
+}
+.op:hover { transform: translateY(-4px); box-shadow: 0 18px 40px -22px rgba(31,29,26,0.35); }
+.op__pipe {
+  padding: 1.1rem clamp(1.1rem, 2.5vw, 1.6rem);
+  background: var(--paper);
+  border-bottom: 1px solid var(--line);
+  margin: 0;
+}
+.op__content { padding: clamp(1.1rem, 2.5vw, 1.6rem); display: flex; flex-direction: column; flex: 1; }
+.op__content .project__title { font-size: clamp(1.25rem, 2.2vw, 1.5rem); margin-top: 0; }
+.op__content .project__desc { font-size: 0.95rem; }
+.op__content .project__tags { margin-top: auto; padding-top: 1.25rem; }
+
+/* Architecture diagrams (icons + flow + AWS boundary) */
+.sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.arch { display: flex; flex-direction: column; gap: 0.9rem; min-height: 19.25rem; justify-content: center; }
+.arch__row { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.6rem 0; }
+.arch__node {
+  display: flex; flex-direction: column; align-items: center; gap: 0.35rem;
+  width: 4.4rem; text-align: center;
+}
+.arch__ico {
+  width: 2.6rem; height: 2.6rem;
+  display: grid; place-items: center;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--ink);
+}
+.arch__ico svg {
+  width: 1.35rem; height: 1.35rem;
+  fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round;
+}
+.arch__node--aws .arch__ico { color: var(--hanko); border-color: rgba(192, 54, 44, 0.35); background: #fbf8f2; }
+.arch__label { font-size: 0.68rem; line-height: 1.25; color: var(--ink-soft); }
+.arch__arrow {
+  position: relative; flex: 0 0 1.1rem; height: 1px; margin-bottom: 1.6rem;
+  background: var(--ink-faint);
+}
+.arch__arrow::after {
+  content: ''; position: absolute; right: -1px; top: -3px;
+  border-left: 5px solid var(--ink-faint); border-top: 3.5px solid transparent; border-bottom: 3.5px solid transparent;
+}
+.arch__arrow--dash { background: none; border-top: 1px dashed var(--ink-faint); height: 0; margin-bottom: 0; }
+.arch__arrow--dash::after { top: -4px; }
+.arch__cloud {
+  position: relative;
+  padding: 1.15rem 0.5rem 0.45rem;
+  border: 1px dashed var(--hanko);
+  border-radius: 8px;
+  background: rgba(192, 54, 44, 0.03);
+}
+.arch__cloud-tag {
+  position: absolute; top: -0.6rem; left: 0.6rem;
+  display: inline-flex; align-items: center; gap: 0.25rem;
+  padding: 0 0.35rem;
+  background: var(--paper);
+  color: var(--hanko); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.08em;
+}
+.arch__cloud-tag svg { width: 0.9rem; height: 0.9rem; fill: none; stroke: currentColor; stroke-width: 1.8; }
+.arch__cloud .arch__arrow { flex-basis: 0.8rem; }
+.arch__iac {
+  display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 0.5rem;
+  padding-top: 0.75rem; border-top: 1px dashed var(--line);
+}
+.arch__node--sm { flex-direction: row; width: auto; gap: 0.4rem; }
+.arch__node--sm .arch__ico { width: 1.9rem; height: 1.9rem; border-radius: 7px; }
+.arch__node--sm .arch__ico svg { width: 1rem; height: 1rem; }
+.arch__node--sm .arch__label { font-size: 0.72rem; color: var(--ink); font-weight: 500; }
+.arch__note { font-size: 0.72rem; color: var(--ink-faint); }
+.arch__down {
+  position: relative; align-self: center;
+  width: 1px; height: 1.1rem; margin: -0.4rem 0 -0.15rem;
+  background: var(--ink-faint);
+}
+.arch__down::after {
+  content: ''; position: absolute; left: -3px; bottom: -1px;
+  border-top: 5px solid var(--ink-faint); border-left: 3.5px solid transparent; border-right: 3.5px solid transparent;
+}
+.more { margin-top: 2rem; }
+
+/* ---------- Experience ---------- */
+.exp {
+  padding: clamp(1.25rem, 3vw, 2rem);
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--hanko);
+  border-radius: var(--radius);
+}
+.exp__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+.exp__title { font-family: var(--font-serif); font-size: clamp(1.3rem, 2.6vw, 1.6rem); }
+.exp__org { color: var(--ink-faint); font-size: 0.9rem; margin-top: 0.2rem; }
+.exp__desc { color: var(--ink-soft); margin: 1rem 0 1.25rem; max-width: 70ch; }
+
 /* ---------- Tech ---------- */
 .tech { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(1.5rem, 4vw, 3rem); }
 .tech__label {
@@ -461,6 +570,10 @@ em { font-style: normal; color: var(--hanko); }
 
   .about, .tech { grid-template-columns: 1fr; }
   .project { grid-template-columns: 1fr; }
+  .ops { grid-template-columns: 1fr; }
+  .arch__node { width: 3.9rem; }
+  .arch__ico { width: 2.3rem; height: 2.3rem; }
+  .arch__arrow { flex-basis: 0.8rem; }
   .project:nth-child(even) .project__media { order: 0; }
   .contact__links { grid-template-columns: 1fr; }
   .footer { flex-direction: column; gap: 0.5rem; text-align: center; }
@@ -474,6 +587,6 @@ em { font-style: normal; color: var(--hanko); }
 
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; transition: none !important; }
-  .reveal { opacity: 1; transform: none; }
+  .js .reveal { opacity: 1; transform: none; }
   html { scroll-behavior: auto; }
 }
