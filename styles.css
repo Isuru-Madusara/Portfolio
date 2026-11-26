@@ -456,6 +456,16 @@ em { font-style: normal; color: var(--hanko); }
   border-radius: var(--radius);
 }
 .exp__head { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; }
+.exp__brand { display: flex; align-items: center; gap: 1rem; }
+.exp__logo {
+  width: 64px; height: 64px; flex-shrink: 0;
+  border-radius: 12px; border: 1px solid var(--line);
+  box-shadow: 0 6px 18px -10px rgba(31, 29, 26, 0.35);
+}
+.exp__company {
+  font-family: var(--font-serif); font-weight: 700;
+  font-size: 0.85rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--hanko);
+}
 .exp__title { font-family: var(--font-serif); font-size: clamp(1.3rem, 2.6vw, 1.6rem); }
 .exp__org { color: var(--ink-faint); font-size: 0.9rem; margin-top: 0.2rem; }
 .exp__desc { color: var(--ink-soft); margin: 1rem 0 1.25rem; max-width: 70ch; }
